@@ -1,63 +1,61 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <link rel="stylesheet" type="text/css" href="resume.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mari Tang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;800&display=swap">
+    <link rel="stylesheet" href="site.css">
   </head>
   <body>
-    <h1>Mari Tang</h1>
-    <a href="/resume.html">Resume</a> |
-    <a href="https://www.linkedin.com/in/ttaanngg/">LinkedIn</a> |
-    <a href="https://open.substack.com/pub/tang">Substack</a> |
-    <a href="https://medium.com/@iamtang">Medium</a>
-    <h2>for fun</h2>
-    <ul>
-      <li>
-        <a href="./shiritoriGen/shiritoriGen.html">shiritori poem generator</a>
-        <ul>
-          <li>
-            This project was a fun one! I'd been able to solve JS algorithms of
-            a similar complexity before, but never had to actually make it
-            interface with the DOM. Some of the ways I'm dealing with scope are
-            suspect (there are a few globals floating around that I need to
-            clean up later), but I'm proud of myself for finding a (semi)
-            practical use for recursion!
-          </li>
-        </ul>
-      </li>
-      <li>
-        <a href="./orderByLength/orderByLength.html"
-          >sort the words in a body of text by length</a
-        >
-        <ul>
-          <li>
-            This is not quite as complex as the shiritoriGen, but I cleaned up a
-            lot of the nonsense and tried my best to work using functional
-            programming strategies. The only places where side effects happen
-            are that I'm mutating my textArr (which doesn't matter b/c it's
-            initialized in the scope of orderByLength anyways), and I'm using a
-            p tag as an output to render the final result. Everything else just
-            passes return values from one function to another. I could probably
-            reduce time complexity, or use built-in methods for some of the
-            stuff I'm doing (I wrote my own function to flatten an array, which
-            I probably didn't have to do), but I'm prety happy with how it works
-            for now.
-          </li>
-        </ul>
-      </li>
-      <li>
-        <a href="./metamorph/metamorph.html">uncover text by length</a>
-        <ul>
-          <li>
-            a little experiment in mixing my own text with someone else's.
-          </li>
-        </ul>
-      </li>
-      <li>
-        <a href="./rivets/index.html">rivets</a>
-        <ul>
-          <li>small narrative + digital drawings</li>
-        </ul>
-      </li>
-    </ul>
+    <div class="wrap">
+      <header>
+        <h1>Mari Tang</h1>
+        <nav aria-label="Links">
+          <ul class="nav">
+            <li><a href="/resume.html">Resume</a></li>
+            <li><a href="https://www.linkedin.com/in/ttaanngg/">LinkedIn</a></li>
+            <li><a href="https://open.substack.com/pub/tang">Substack</a></li>
+            <li><a href="https://medium.com/@iamtang">Medium</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <section>
+          <h2>for fun</h2>
+          <dl class="entries">
+            <dt><a href="./shiritoriGen/shiritoriGen.html">shiritori poem generator</a></dt>
+            <dd>
+              This project was a fun one! I'd been able to solve JS algorithms of
+              a similar complexity before, but never had to actually make it
+              interface with the DOM. Some of the ways I'm dealing with scope are
+              suspect (there are a few globals floating around that I need to
+              clean up later), but I'm proud of myself for finding a (semi)
+              practical use for recursion!
+            </dd>
+            <dt><a href="./orderByLength/orderByLength.html">sort the words in a body of text by length</a></dt>
+            <dd>
+              This is not quite as complex as the shiritoriGen, but I cleaned up a
+              lot of the nonsense and tried my best to work using functional
+              programming strategies. The only places where side effects happen
+              are that I'm mutating my textArr (which doesn't matter b/c it's
+              initialized in the scope of orderByLength anyways), and I'm using a
+              p tag as an output to render the final result. Everything else just
+              passes return values from one function to another. I could probably
+              reduce time complexity, or use built-in methods for some of the
+              stuff I'm doing (I wrote my own function to flatten an array, which
+              I probably didn't have to do), but I'm prety happy with how it works
+              for now.
+            </dd>
+            <dt><a href="./metamorph/metamorph.html">uncover text by length</a></dt>
+            <dd>a little experiment in mixing my own text with someone else's.</dd>
+            <dt><a href="./rivets/index.html">rivets</a></dt>
+            <dd>small narrative + digital drawings</dd>
+          </dl>
+        </section>
+      </main>
+    </div>
   </body>
 </html>
