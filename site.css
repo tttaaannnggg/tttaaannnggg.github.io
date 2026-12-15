@@ -42,7 +42,7 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .nav li + li::before { content: "·"; padding: 0 .6em; }
 
 /* project entries (index) */
-.entries { margin: 0; }
+.entries { margin: 26px 0 0; }
 .entries dt { font-weight: 700; margin: 16px 0 3px; }
 .entries dd { margin: 0; font-size: .92rem; }
 .entries dt:first-child { margin-top: 0; }
